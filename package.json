@@ -1,0 +1,16 @@
+{
+  "name": "playwright-typescript-e2e-framework",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A production-minded Playwright and TypeScript E2E framework for SauceDemo.",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^22.15.30",
+    "typescript": "^5.8.3"
+  }
+}
